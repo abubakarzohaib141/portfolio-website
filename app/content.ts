@@ -1,4 +1,4 @@
-export const contact = "hello@abzagent.online";
+export const contact = "hello@bakarflow.online";
 export const rooms = [
   "Atrium",
   "Projects",
